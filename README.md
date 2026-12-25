@@ -20,8 +20,8 @@ Design phase: Dec 2026 – Mar 2027, alongside IELTS preparation.
 - [x] Properties P1–P5 (`docs/PROPERTIES.md`)
 - [x] Oracle plan (`docs/ORACLE.md`)
 - [x] Harness design (`docs/DESIGN.md`)
-- [ ] Seeded fuzz tests (`src/test/java/com/sm9/fuzz/`)
-- [ ] Fuzz report (`docs/FUZZ_REPORT.md`)
+- [x] Seeded fuzz tests (`src/test/java/com/sm9/fuzz/`)
+- [x] Fuzz report (`docs/FUZZ_REPORT.md`)
 
 ## Relationship to sm9-signature-java
 
