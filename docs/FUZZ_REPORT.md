@@ -13,10 +13,10 @@
 | `randomGarbageIsRejectedInAControlledWay` | 500 random byte strings, length 0–299 | P3: no false acceptance, no exception other than `IllegalArgumentException` |
 
 ## Results
-- Total tests: 53 (50 original + 3 fuzz), failures 0, errors 0.
+- Total tests: 54 (50 original + 3 fuzz + 1 off-curve guard)
 - Random-byte inputs: 500; false acceptances: 0; unexpected exceptions: 0.
 - Local run time of the 3 fuzz tests: about 58 s.
-- Mutation analysis (code unchanged from sm9-signature-java v1.1.0): 34 mutants, 33 killed (97%), 1 NO_COVERAGE, test strength 100%, line coverage 95% (112/118).
+- Mutation analysis: 34 mutants, 34 killed (100%), 0 NO_COVERAGE, test strength 100%.
 - CI: GitHub Actions run #7 on `main`, success.
 
 ## Observations
