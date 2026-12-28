@@ -15,4 +15,18 @@ Candidates, to be evaluated after March 2027:
 
 Differential check: feed the same (ID, message, signature) to both implementations and compare the boolean result. Any disagreement is recorded with the exact input.
 
-Status: not started.
+## Status: implemented (Bouncy Castle 1.86)
+
+`BouncyCastleDifferentialTest` compares the JPBC-based implementation with Bouncy Castle 1.86
+(`SM9Signer`, `SM9SigMasterPrivateKeyParameters`) over 10 seeded rounds:
+
+- BC signs → JPBC verifies: 10/10 accepted
+- JPBC signs → BC verifies: 10/10 accepted
+- One-bit tampered BC signature → rejected by both
+
+Encoding differences found and handled:
+
+- BC master public key is `0x04 || x || y` (129 bytes); each Fq2 coordinate's two 32-byte halves are in the
+  opposite order from JPBC, so they are swapped before loading into JPBC.
+- BC signature is 32-byte `h || 0x04 || 64-byte S`; JPBC signature is 32-byte `h || 64-byte S`.
+
