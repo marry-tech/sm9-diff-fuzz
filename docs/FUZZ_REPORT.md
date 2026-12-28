@@ -13,7 +13,8 @@
 | `randomGarbageIsRejectedInAControlledWay` | 500 random byte strings, length 0–299 | P3: no false acceptance, no exception other than `IllegalArgumentException` |
 
 ## Results
-- Total tests: 54 (50 original + 3 fuzz + 1 off-curve guard)
+- Total tests: 55 (50 original + 3 fuzz + 1 off-curve guard)
+- Oracle B: 10 rounds, both directions agree, 0 disagreements
 - Random-byte inputs: 500; false acceptances: 0; unexpected exceptions: 0.
 - Local run time of the 3 fuzz tests: about 58 s.
 - Mutation analysis: 34 mutants, 34 killed (100%), 0 NO_COVERAGE, test strength 100%.
@@ -25,5 +26,5 @@
 
 ## Limitations
 - Only one implementation (JPBC) is tested.
-- Oracle A (published vectors) only; Oracle B (Bouncy Castle) is not connected yet.
+- Oracle A (published vectors) only.
 - No coverage-guided fuzzing, no timing or side-channel analysis.
