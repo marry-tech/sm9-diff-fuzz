@@ -38,9 +38,10 @@
         <!-- SM3 hash function required by SM9 (GM/T 0004) -->
         <dependency>
             <groupId>org.bouncycastle</groupId>
-            <artifactId>bcprov-jdk15on</artifactId>
-            <version>1.70</version>
+            <artifactId>bcprov-jdk18on</artifactId>
+            <version>1.86</version>
         </dependency>
+
 
         <dependency>
             <groupId>junit</groupId>
