@@ -22,6 +22,7 @@ Design phase: Dec 2026 – Mar 2027, alongside IELTS preparation.
 - [x] Harness design (`docs/DESIGN.md`)
 - [x] Seeded fuzz tests (`src/test/java/com/sm9/fuzz/`)
 - [x] Fuzz report (`docs/FUZZ_REPORT.md`)
+- [x] Oracle B differential test (Bouncy Castle 1.86)
 
 ## Relationship to sm9-signature-java
 
